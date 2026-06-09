@@ -1,0 +1,3 @@
+requests
+clickhouse-connect
+python-dotenv
